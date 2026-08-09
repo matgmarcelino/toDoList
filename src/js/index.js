@@ -225,7 +225,9 @@ function clearTaskModalValues() {
 
 function resetTaskModalMessages() {
   document.querySelector("#taskModalTitleMessage").classList.remove("invalid");
-  document.querySelector("#taskModalDueDateMessage").classList.remove("invalid");
+  document
+    .querySelector("#taskModalDueDateMessage")
+    .classList.remove("invalid");
 }
 
 function taskInputsAreValid(data) {
